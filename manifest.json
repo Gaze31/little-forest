@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Little Forest",
+  "version": "1.0.0",
+  "description": "A peaceful forest of cute animals that lives beside your PDFs and web pages.",
+  "minimum_chrome_version": "116",
+  "permissions": ["sidePanel", "activeTab", "scripting", "storage"],
+  "action": { "default_title": "Little Forest", "default_popup": "popup.html" },
+  "side_panel": { "default_path": "forest.html" },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+}

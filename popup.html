@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Little Forest</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="popup">
+  <canvas id="peek" aria-hidden="true"></canvas>
+  <main>
+    <button id="side" class="main">Open beside my PDF</button>
+    <button id="strip">Walk along this page</button>
+    <button id="tab">Open in a full tab</button>
+    <p id="message" role="status"></p>
+
+    <fieldset>
+      <legend>Time in the forest</legend>
+      <label><input type="radio" name="time" value="auto"><span>Auto</span></label>
+      <label><input type="radio" name="time" value="day"><span>Day</span></label>
+      <label><input type="radio" name="time" value="sunset"><span>Sunset</span></label>
+      <label><input type="radio" name="time" value="night"><span>Night</span></label>
+    </fieldset>
+    <fieldset>
+      <legend>Mood</legend>
+      <label><input type="radio" name="energy" value="calm"><span>Calm</span></label>
+      <label><input type="radio" name="energy" value="playful"><span>Playful</span></label>
+    </fieldset>
+  </main>
+  <script src="animals.js"></script>
+  <script src="forest.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

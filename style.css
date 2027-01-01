@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.4 ui-rounded, "Arial Rounded MT Bold", system-ui, sans-serif; color: #26402f; }
+
+/* the forest in the side panel or a tab */
+.forest-page { height: 100vh; overflow: hidden; background: #86c76c; }
+.forest-page canvas { display: block; width: 100%; height: 100%; cursor: pointer; }
+#hint {
+  position: fixed; left: 12px; right: 12px; top: 12px; margin: 0 auto; max-width: 340px; padding: 8px 14px;
+  border-radius: 14px; background: #fffdf6; text-align: center; pointer-events: none; transition: opacity .6s;
+}
+#hint.gone { opacity: 0; }
+
+/* the toolbar menu */
+.popup { width: 290px; background: #f3f8ea; }
+.popup canvas { display: block; width: 100%; height: 120px; background: #cfeaf0; }
+main { display: grid; gap: 8px; padding: 14px; }
+button {
+  padding: 10px 12px; border: 2px solid #2f6b47; border-radius: 12px; background: #fffdf6; color: #24553a;
+  font: inherit; cursor: pointer;
+}
+button:hover { background: #e3f2d6; }
+button.main { background: #2f6b47; color: #fff; }
+button.main:hover { background: #24553a; }
+button:focus-visible, input:focus-visible + span { outline: 3px solid #f0a23e; outline-offset: 1px; }
+#message { margin: 0; color: #a33a2c; }
+#message:empty { display: none; }
+fieldset { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 0; padding: 0; border: 0; }
+legend { padding: 0; margin-bottom: 5px; }
+label { cursor: pointer; }
+input { position: absolute; opacity: 0; }
+label span { display: block; padding: 5px 10px; border-radius: 10px; background: #dfeccf; }
+input:checked + span { background: #2f6b47; color: #fff; }
